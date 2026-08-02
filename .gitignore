@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Build
+dist/
+build/
+*.log
+*.egg-info/
+
+# tiktok-poster: トークン・Cookie（シークレット類は絶対にcommitしない）
+var/
+cookies*.txt
+.coverage
+
+# Claude Code (project memory は project-local には置かない)
+.claude/settings.local.json
